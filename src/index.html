@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Maker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Video Maker</h1>
+      <p>Combine songs with videos automatically</p>
+    </header>
+
+    <main>
+      <section class="file-pickers">
+        <div class="picker-group">
+          <label>Audio Files Folder</label>
+          <div class="picker-row">
+            <button id="btn-audio" class="btn-picker">Select Folder</button>
+            <span id="label-audio" class="path-label">No folder selected</span>
+          </div>
+        </div>
+
+        <div class="picker-group">
+          <label>Intro Video (Optional)</label>
+          <div class="picker-row">
+            <button id="btn-intro" class="btn-picker">Select Video</button>
+            <span id="label-intro" class="path-label">No file selected</span>
+          </div>
+        </div>
+
+        <div class="picker-group">
+          <label>Main Loop Video</label>
+          <div class="picker-row">
+            <button id="btn-main" class="btn-picker">Select Video</button>
+            <span id="label-main" class="path-label">No file selected</span>
+          </div>
+        </div>
+
+        <div class="picker-group">
+          <label>Outro Video (Optional)</label>
+          <div class="picker-row">
+            <button id="btn-outro" class="btn-picker">Select Video</button>
+            <span id="label-outro" class="path-label">No file selected</span>
+          </div>
+        </div>
+
+        <div class="picker-group">
+          <label>Output Video Path</label>
+          <div class="picker-row">
+            <button id="btn-output" class="btn-picker">Save As...</button>
+            <span id="label-output" class="path-label">No output path selected</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="progress-section" id="progress-container" style="display: none;">
+        <div class="progress-bar-bg">
+          <div id="progress-bar" class="progress-bar-fill"></div>
+        </div>
+        <p id="progress-message">Starting process...</p>
+      </div>
+
+      <button id="btn-generate" class="btn-primary" disabled>Generate Video</button>
+    </main>
+
+    <div id="status-overlay" class="overlay" style="display: none;">
+      <div class="overlay-content">
+        <h2 id="overlay-title">Processing...</h2>
+        <p id="overlay-message">Your video is being generated.</p>
+        <button id="btn-close-overlay" class="btn-secondary" style="display: none;">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

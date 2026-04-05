@@ -1,0 +1,33 @@
+{
+  "name": "video-maker",
+  "version": "1.0.0",
+  "description": "Automatically generate videos from audio files and video clips",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder --mac",
+    "build:dir": "electron-builder --mac --dir"
+  },
+  "build": {
+    "appId": "com.videomaker.app",
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.video"
+    },
+    "extraResources": [
+      "assets/**"
+    ]
+  },
+  "keywords": ["video", "audio", "ffmpeg", "electron", "macos"],
+  "author": "Atul",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^29.1.0",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "fluent-ffmpeg": "^2.1.2",
+    "tmp": "^0.2.3"
+  }
+}
